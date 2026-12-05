@@ -2,9 +2,7 @@
 
 [简体中文](README.md) | **English**
 
-M.S. student in Electronic Information at Wuhan University of Technology. I deploy vision models on
-edge devices: model conversion and quantization, NPU scheduling, multi-threaded pipelines, and
-latency tuning. All numbers below are measured on real hardware.
+M.S. student in Electronic Information at Wuhan University of Technology.
 
 | Project | What it does | Measured |
 |---|---|---|
