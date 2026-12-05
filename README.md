@@ -4,7 +4,7 @@
 
 武汉理工大学电子信息专硕（在读）。
 
-| 项目 | 一句话 | 关键指标 |
+| 项目 | 描述 | 关键指标 |
 |---|---|---|
 | [rk3588-dms-fatigue-monitor](https://github.com/ImJRong/rk3588-dms-fatigue-monitor) | 驾驶员疲劳监测，双模型上 NPU，几何判据替代分类模型 | 单帧 22–28 ms，两级流水线 |
 | [multi-road-crossing-vehicle-count](https://github.com/ImJRong/multi-road-crossing-vehicle-count) | 多路口车流统计 Python 原型，YOLOv8n + ByteTrack | ONNX → RKNN INT8 全流程 |
