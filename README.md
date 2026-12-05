@@ -15,5 +15,3 @@
 **工具链**：C++17 / CMake / OpenCV / RKNN / ONNX Runtime / OpenVINO / Linux
 
 **联系**：RONGG759@hotmail.com
-
-> Embedded vision and on-device AI deployment. All numbers measured on real hardware.
